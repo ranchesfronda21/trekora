@@ -1,0 +1,7 @@
+{
+  "name": "Trekora Expedition",
+  "description": "Trekora Expedition is a premier mountain tourism and adventure company providing safe and meaningful expeditions globally, for all skill levels, from day hikes to multi-day summit climbs.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
